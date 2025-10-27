@@ -1,0 +1,20 @@
+# Node
+node_modules/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+
+# React build
+/web/dist/
+/web/node_modules/
+/web/.vite/
+
+
+
+
