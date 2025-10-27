@@ -1,20 +1,21 @@
-# Node
-node_modules/
-npm-debug.log*
+# Ignore data and uploads
+/data/
+/data/uploads/
+/*.tif
+*.tif
 
 # Python
+venv/
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-venv/
+
+# Node
+/web/node_modules/
+/api/node_modules/
+
+# Environment files
 .env
 
-# React build
-/web/dist/
-/web/node_modules/
-/web/.vite/
-
-
-
-
+# OS files
+.DS_Store
+Thumbs.db
